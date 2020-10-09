@@ -12,12 +12,42 @@
 
 **_For Example:_**
 
-Raising a request for DCOS Environment/ UCP Environment/ HPECP:
+Raising a request for DCOS Environment/ UCP Environment/ HPECP issues:
 
 ![](https://github.com/palak-singla06/mynewrepo/blob/master/gif/dcos.gif)
 ![](https://github.hpe.com/CaaSonHPE/Wiki/blob/master/gifs/dcos.gif)
 
-Raising a request for ELK Stack:
+***
+
+Raising a request for ELK Stack issues:
 
 ![](https://github.com/palak-singla06/mynewrepo/blob/master/gif/elk.jpg)
 ![](https://github.hpe.com/CaaSonHPE/Wiki/blob/master/images/SNOW/elk.jpg)
+
+***
+
+Raising a request for Jenkins issues:
+
+![](https://github.hpe.com/CaaSonHPE/Wiki/blob/master/images/SNOW/elk.jpg)
+
+***
+
+Raising a request for Vault issues:
+
+![](https://github.hpe.com/CaaSonHPE/Wiki/blob/master/images/SNOW/elk.jpg)
+
+***
+
+Raising a request for DTR issues:
+
+![](https://github.hpe.com/CaaSonHPE/Wiki/blob/master/images/SNOW/elk.jpg)
+
+***
+
+Raising a request for Portworx issues:
+
+![](https://github.hpe.com/CaaSonHPE/Wiki/blob/master/images/SNOW/elk.jpg)
+
+
+
+
