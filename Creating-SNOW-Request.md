@@ -19,34 +19,37 @@ Raising a request for DCOS Environment/ UCP Environment/ HPECP issues:
 
 ***
 
-Raising a request for ELK Stack issues:
+ELK Stack issues:
 
 ![](https://github.com/palak-singla06/mynewrepo/blob/master/gif/elk.jpg)
 ![](https://github.hpe.com/CaaSonHPE/Wiki/blob/master/images/SNOW/elk.jpg)
 
 ***
 
-Raising a request for Jenkins issues:
+Jenkins issues:
 
+![](https://github.com/palak-singla06/mynewrepo/blob/master/gif/jenkins.jpg)
 ![](https://github.hpe.com/CaaSonHPE/Wiki/blob/master/images/SNOW/elk.jpg)
 
 ***
 
-Raising a request for Vault issues:
+Vault issues:
 
+![](https://github.com/palak-singla06/mynewrepo/blob/master/gif/vault.jpg)
 ![](https://github.hpe.com/CaaSonHPE/Wiki/blob/master/images/SNOW/elk.jpg)
 
 ***
 
-Raising a request for DTR issues:
+DTR issues:
 
+![](https://github.com/palak-singla06/mynewrepo/blob/master/gif/dtr.jpg)
 ![](https://github.hpe.com/CaaSonHPE/Wiki/blob/master/images/SNOW/elk.jpg)
 
 ***
 
-Raising a request for Portworx issues:
+Portworx issues:
 
-![](https://github.hpe.com/CaaSonHPE/Wiki/blob/master/images/SNOW/elk.jpg)
+![](https://github.hpe.com/CaaSonHPE/Wiki/blob/master/images/SNOW/portworx.jpg)
 
 
 
