@@ -8,7 +8,7 @@
 7. Submit the request by clicking on *Submit* on the right
 8. Email notification will be received from **ServiceNow** with the Request details
 
-![](https://github.com/palak-singla06/mynewrepo/blob/master/first.gif)
+![](https://github.com/palak-singla06/mynewrepo/blob/master/gif/snow.gif)
 ![](https://github.hpe.com/CaaSonHPE/Wiki/blob/master/gifs/SNOW.gif)
 
 **_For Example:_**
