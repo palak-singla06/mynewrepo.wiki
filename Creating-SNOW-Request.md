@@ -8,6 +8,6 @@
 7.	Click on Submit
 8.	Email notifications will be received once the request is submitted and CaaS Team addresses it
 
-![Example](palak-singla06/mynewrepo/first.gif)
+![](first.gif)
 
 
