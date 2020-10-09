@@ -13,9 +13,9 @@
 
 ***
 
-You can refer to the below examples to create a Service Now Request for a particular technology. Please note that all the required fields should be filled according to your application which best describes your issue.
-
 **_For Example:_**
+
+You can refer to the below examples to create a Service Now Request for a particular technology. Please note that all the required fields should be filled according to your application which best describes your issue.
 
 **DC/OS or Docker-EE UCP or HPE Container Platform:**
 
