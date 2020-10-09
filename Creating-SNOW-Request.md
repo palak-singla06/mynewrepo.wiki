@@ -20,7 +20,7 @@ Raising a request for DCOS Environment/ UCP Environment/ HPECP issues:
 
 ***
 
-ELK Stack issues:
+ELK issues:
 
 ![](https://github.com/palak-singla06/mynewrepo/blob/master/gif/elk.jpg)
 ![](https://github.hpe.com/CaaSonHPE/Wiki/blob/master/images/SNOW/elk.jpg)
