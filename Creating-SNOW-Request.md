@@ -13,7 +13,7 @@
 
 **_For Example:_**
 
-Raising a request for DCOS Environment/ UCP Environment/ HPECP issues:
+Raising a request for DC/OS or Docker-EE UCP or HPE Container Platform issues:
 
 ![](https://github.com/palak-singla06/mynewrepo/blob/master/gif/dcos.gif)
 ![](https://github.hpe.com/CaaSonHPE/Wiki/blob/master/gifs/example-snow.gif)
