@@ -13,42 +13,44 @@
 
 **_For Example:_**
 
-Raising a request for DC/OS or Docker-EE UCP or HPE Container Platform issues:
+You can refer to the below examples to create a Service Now Request for a particular technology. Please note that all the required fields should be filled according to your application issue.
+
+**DC/OS or Docker-EE UCP or HPE Container Platform:**
 
 ![](https://github.com/palak-singla06/mynewrepo/blob/master/gif/dcos.gif)
 ![](https://github.hpe.com/CaaSonHPE/Wiki/blob/master/gifs/example-snow.gif)
 
 ***
 
-ELK issues:
+**Elastic Search (ELK):**
 
 ![](https://github.com/palak-singla06/mynewrepo/blob/master/gif/elk.jpg)
 ![](https://github.hpe.com/CaaSonHPE/Wiki/blob/master/images/SNOW/elk.jpg)
 
 ***
 
-Jenkins issues:
+**Jenkins:**
 
 ![](https://github.com/palak-singla06/mynewrepo/blob/master/gif/jenkins.jpg)
 ![](https://github.hpe.com/CaaSonHPE/Wiki/blob/master/images/SNOW/jenkins.jpg)
 
 ***
 
-Vault issues:
+**Vault:**
 
 ![](https://github.com/palak-singla06/mynewrepo/blob/master/gif/vault.jpg)
 ![](https://github.hpe.com/CaaSonHPE/Wiki/blob/master/images/SNOW/vault.jpg)
 
 ***
 
-DTR issues:
+**Docker Trust Registry (DTR):**
 
 ![](https://github.com/palak-singla06/mynewrepo/blob/master/gif/dtr.jpg)
 ![](https://github.hpe.com/CaaSonHPE/Wiki/blob/master/images/SNOW/dtr.jpg)
 
 ***
 
-Portworx issues:
+**Portworx:**
 
 ![](https://github.com/palak-singla06/mynewrepo/blob/master/gif/portworx.jpg)
 ![](https://github.hpe.com/CaaSonHPE/Wiki/blob/master/images/SNOW/portworx.jpg)
