@@ -1,4 +1,4 @@
-# Follow these steps to create a SNOW Request to CaaS Team in case of any issues
+## Follow these steps to create a SNOW Request to CaaS Team in case of any issues
 1.	Go to [Service Now Portal](https://hpe.service-now.com/sp?sysparm_stack=no)
 2.	Login to the portal using HPE Employee SSO
 3.	Navigate to Request Something -> Cloud -> CaaS Operations Request
@@ -9,3 +9,4 @@
 8.	Email notifications will be received once the request is submitted and CaaS Team addresses it
 
 ![](https://github.com/palak-singla06/mynewrepo/blob/master/first.gif)
+
