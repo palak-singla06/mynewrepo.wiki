@@ -2,7 +2,7 @@
 1. Go to [Service Now Portal](https://hpe.service-now.com/sp?sysparm_stack=no)
 2. Login to the portal using **HPE Employee SSO**
 3. Navigate to *Request Something* -> *Cloud* -> *CaaS Operations Request*
-4. Fill out the form. Provide the Required Information - *Requested for*, *Data Center location*, *Environment*, *Technology* and *Issue Description*
+4. Fill out the form by providing the Required Information - *Requested for*, *Data Center location*, *Environment*, *Technology* and *Issue Description*
 5. Fill out the required fields that will pop up once you select a particular technology
 6. Attachments can be added if any
 7. Submit the request by clicking on *Submit* on the right
