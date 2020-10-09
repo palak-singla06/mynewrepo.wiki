@@ -9,13 +9,14 @@
 8. Email notification will be received from **ServiceNow** with the Request details
 
 ![](https://github.com/palak-singla06/mynewrepo/blob/master/first.gif)
+![](https://github.hpe.com/CaaSonHPE/Wiki/blob/master/gifs/SNOW.gif)
 
 **_For Example:_**
 
 Raising a request for DCOS Environment/ UCP Environment/ HPECP issues:
 
 ![](https://github.com/palak-singla06/mynewrepo/blob/master/gif/dcos.gif)
-![](https://github.hpe.com/CaaSonHPE/Wiki/blob/master/gifs/dcos.gif)
+![](https://github.hpe.com/CaaSonHPE/Wiki/blob/master/gifs/example-snow.gif)
 
 ***
 
@@ -29,26 +30,27 @@ ELK Stack issues:
 Jenkins issues:
 
 ![](https://github.com/palak-singla06/mynewrepo/blob/master/gif/jenkins.jpg)
-![](https://github.hpe.com/CaaSonHPE/Wiki/blob/master/images/SNOW/elk.jpg)
+![](https://github.hpe.com/CaaSonHPE/Wiki/blob/master/images/SNOW/jenkins.jpg)
 
 ***
 
 Vault issues:
 
 ![](https://github.com/palak-singla06/mynewrepo/blob/master/gif/vault.jpg)
-![](https://github.hpe.com/CaaSonHPE/Wiki/blob/master/images/SNOW/elk.jpg)
+![](https://github.hpe.com/CaaSonHPE/Wiki/blob/master/images/SNOW/vault.jpg)
 
 ***
 
 DTR issues:
 
 ![](https://github.com/palak-singla06/mynewrepo/blob/master/gif/dtr.jpg)
-![](https://github.hpe.com/CaaSonHPE/Wiki/blob/master/images/SNOW/elk.jpg)
+![](https://github.hpe.com/CaaSonHPE/Wiki/blob/master/images/SNOW/dtr.jpg)
 
 ***
 
 Portworx issues:
 
+![](https://github.com/palak-singla06/mynewrepo/blob/master/gif/portworx.jpg)
 ![](https://github.hpe.com/CaaSonHPE/Wiki/blob/master/images/SNOW/portworx.jpg)
 
 
