@@ -1,12 +1,11 @@
 ## Follow these steps to create a SNOW Request to CaaS Team in case of any issues
-1. Go to [Service Now Portal](https://hpe.service-now.com/sp?sysparm_stack=no)
-2. Login to the portal using **HPE Employee SSO**
-3. Navigate to *Request Something* -> *Cloud* -> *CaaS Operations Request*
-4. Fill out the form by providing the Required Information - *Requested for*, *Data Center location*, *Environment*, *Technology* and *Issue Description*
-5. Fill out the required fields that will pop up once you select a particular technology
-6. Attachments can be added if any
-7. Submit the request by clicking on *Submit* on the right
-8. Email notification will be received from **ServiceNow** with the Request details
+1. Login to [Service Now Portal](https://hpe.service-now.com/sp?sysparm_stack=no)
+2. Navigate to *Request Something* -> *Cloud* -> *CaaS Operations Request*
+3. Fill out the form by providing the Required Information - *Requested for*, *Data Center location*, *Environment*, *Technology* and *Issue Description*
+4. Fill out the required fields that populates once you select a particular technology.
+5. Please attach any necessary files corresponding to the request.
+6. Submit the request by clicking on *Submit* on the right
+7. Email notification will be sent from **ServiceNow** with the Request details and request RITM will be used further updates.
 
 ![](https://github.com/palak-singla06/mynewrepo/blob/master/gif/snow.gif)
 ![](https://github.hpe.com/CaaSonHPE/Wiki/blob/master/gifs/SNOW.gif)
