@@ -16,4 +16,5 @@
 ---------------3------------------
 ![](https://github.com/palak-singla06/mynewrepo.git/first.gif)
 --------------4-----------
+![GIF](mynewrepo/first.gif)
 
